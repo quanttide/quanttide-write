@@ -4,6 +4,8 @@
 
 ### 变更
 
+- `data/library` 新增 `jingjiang/`（晋江签约申请规则总结：条件、流程、表单字段与红线）
+
 - 实验室子模块改名：`examples/default` → `examples/quanttide-write-lab`（仓 quanttide-laboratory-of-narrative-engineering → quanttide-write-lab）
 
 
